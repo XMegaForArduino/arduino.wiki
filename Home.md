@@ -1,6 +1,22 @@
-Welcome to the arduino wiki!
+This is the 'arduino' directory for the XMega For Arduino project, hosted on github.
 
-This is a stub page.  I shall add more stuff later.
+The purpose of this project is to provide 'board support' for ATMel ATXMega processors,
+specifically the ATXMega64D4 processor.  Support for ATXMega128A1 is on-going.  Other processors
+can be supported in the future.  If you want to commit changes, fixes, or become a committer for
+a particular processor type, please let me know.  This is a publically supported project, and the
+files are freely available at no charge under the same license provisions as the Arduino IDE and
+libraries from which they were derived.
+
+Use of the 'Community Project' logo is in accordance with the [Arduino Community Logo](http://arduino.cc/en/Trademark/CommunityLogo) rules.
+
+Files in this repository are the basic "board support" files needed to provide proper startup
+code for an xmega, as well as core libraries.  Variant header files are according to the processor
+that is being used.  Each ATXMega processor series has specific hardware as well as a particular
+interrupt table layout, and the address of the boot section varies based on the amount of NVRAM
+available for user code space.  This project has specifically been designed to allow you to use
+the Arduino IDE 'as-is', by simply using symbolic links to point to the 'cores' and 'variants'
+directories (or copying the files directly) within the arduino environment.
+
+Explicit instructions on setting this up to be provided at some point in the near future.  For now, it is documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
 
 For more information, visit the [S.F.T. Inc. xmega64d4 project page](http://mrp3.com/xmega64d4.html)
-
