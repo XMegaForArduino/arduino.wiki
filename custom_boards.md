@@ -9,7 +9,7 @@ TODO:  general description of how it works
 
 There are '#define's you can use to customize the serial port definitions.  For some CPUs there may be as many as 8 USARTs.  You can map the pins however you like in the various mapping arrays, but making sure they are assigned correctly takes a bit of work.
 
-The default values are as follows:<br>
+The default values have 'Serial' on PORTD pins 2/3, and 'Serial2' on PORTC pins 2/3, and are defined as follows in pins_arduino.h:<br>
 <br>
 &nbsp;// serial port 0<br>
 &nbsp;#define SERIAL_0_PORT_NAME PORTD<br>
