@@ -49,4 +49,4 @@ You will notice there are 2 commented out entries for 'SERIAL_0_REMAP' and 'SERI
 <br>
 Similarly, for CPUs with a lot of USART options, you should be able to arbitrarily assign ANY USART to ANY pre-defined serial port.
 
-<b>NOTE:</b>  you can use 'SERIAL_0' through 'SERIAL_3' which correspond to Serial0, Serial2, Serial3, and Serial4 objects, similar to the MEGA2560.  In the future, additional serial supports (up to 8) may be supported.
+<b>NOTE:</b>  you can use 'SERIAL_0_xxx' through 'SERIAL_3_xxx' which correspond to the Serial, Serial2, Serial3, and Serial4 objects, similar to the MEGA2560.  These are implemented in 'HardwareSerial.cpp'.  In the future, additional serial ports (up to 8) may be supported.
