@@ -1,5 +1,4 @@
-#Built-in Board Support
-
+# Built-in Board Support in the 'variants' sub-directory
 
 The following board variants are currently supported 'out of the box' by this project:
 
@@ -16,6 +15,15 @@ This is a generic implementation of the ATXMega32e5 processor.  It maps Port D's
 ### atxmega128a1
 
 This is a generic implementation of the ATXMega128A1 processor.  Work in progress.
+
+
+<br>
+<br>
+### cc0_atxmega_e5
+
+This is a specific board implementation for the [cc0 atxmega32e5 breakout board](https://www.tindie.com/products/andete/atxmega32e5-breakout-board/)
+
+this is a work in progress
 
 
 <br>
