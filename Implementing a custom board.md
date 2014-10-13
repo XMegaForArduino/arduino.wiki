@@ -1,17 +1,23 @@
 # Using the 'pins_arduino.h' for a custom board
 
 One of the most flexible things the Arduino IDE allows you to do is set up a custom board via the 'variants' directory tree and 'pins_arduino.h'.
-
+<br>
+The basic use of 'pins_arduino.h' is to map out the functionality that is specific to a particular board.  Not every CPU will have the same peripherals or number of ports or I/O pins.  The Arduino environment has digital and analog pin assignments that are abstracted from the actual pin and port numbers.  It is the job of the 'pins_arduino.h' file to map digital pins and analog pins to the actual physical ports and pins.
+<br>
+Additionally, not all hardware will map I/O pins to the same peripherals.  In some cases, the default serial port or TWI implementation can be on a different pin/port combination than another board might have.  All of these specifics are defined within 'pins_arduino.h'.  Each 'variants' sub-directory has a unique 'pins_arduino.h', and you choose which one to use using the board definition in 'boards.txt'.
+<br>
 There is an open issue in 'issues' [Issue #7](https://github.com/XMegaForArduino/arduino/issues/7) that is basically a request for board support.  You can post your pin mapping here (along with a sub-directory name) to request support for your board.
-
-
+<br>
+<br>
 TODO:  expanded general description of how it works
-
-
+<br>
+<br>
+<br>
 ### Arduino IDE capabilities
 
 The Arduino IDE allows you to add definitions to the 'boards.txt' file for a particular CPU, 'core' and 'variant', flash protocol, serial UART speed, and so forth.
-
+<br>
+<br>
 ### 'cores' directory tree
 
 The 'cores' directory tree contains the main implementation of the Arduino startup code, along with specific implementation for a series of CPUs.  As an example, the code needed for 'robot' may be significantly different than that for an Uno, and so there are different 'core' directories for these two already.  The 'XMega For Arduino' project defines the 'xmega' sub-directory, containing files specific to the xmega procesors.
@@ -19,13 +25,15 @@ The 'cores' directory tree contains the main implementation of the Arduino start
 When you install the 'XMega For Arduino' code, you will either use a symbolic link, or copy the 'xmega' directory into the Arduino IDE's 'cores' tree.
 
 You will probably NOT need to make a new 'cores' directory entry unless you introduce a new family of CPUs.
-
+<br>
+<br>
 ### variants directory tree
 
-The 'variants' directory tree contains a large number of sub-directories, one for each supported board type.  When you install the 'XMega For Arduino' code, you will either use symbolic links or copy each directory individually into the Arduino IDE's 'variants' tree.
+The 'variants' directory tree contains a large number of sub-directories, one for each supported board type, each containing a single file 'pins_arduino.h' that is unique to that particular 'variant'.  When you install the 'XMega For Arduino' code, you will either use symbolic links or copy each directory individually into the Arduino IDE's 'variants' tree.
 
 If your board has differnt pin assignments than any of the existing header files, you can create your own as necessary to implement your board.  Then you would make an entry in 'boards.txt' that corresponds to this particular variant, naming your board as the board type.
-
+<br>
+<br>
 ### boards.txt file
 
 This file contains an entry for each board supported by the Arduino IDE.  There is a patch file in the 'XMega For Arduino' project 'patch.boards.txt' that can be used to patch the existing 'boards.txt' file to include the pre-defined board types supported by this project.  Adding more entries is relatively straightforward.  Just make a copy of a similar section, and change names where appropriate.  Make sure that the board type is unique for your board, however.
@@ -44,8 +52,9 @@ A typical section might look like this:<br>
 &nbsp;&nbsp;myboard.build.variant=myboard<br>
 
 This would describe a board that uses an atxmega64d4 processor, with a bootloader that supports the 'arduino' protocol (avrdude serial) to flash it, at a baud rate of 115kbaud, and a 'variants' sub-directory name 'myboard' containing the 'pins_arduino.h' file.
-
-
+<br>
+<br>
+<br>
 ## Customized Serial Ports
 
 There are '#define's you can use to customize the serial port definitions within the 'pins_arduino.h' file for your board.  For some CPUs (such as the ATXMega128A1) there may be as many as 8 USARTs.  You can map the pins however you like in the various mapping arrays, but making sure they are assigned correctly can take a bit of work.
@@ -91,3 +100,5 @@ You will notice there are 2 commented out entries for 'SERIAL_0_REMAP' and 'SERI
 Similarly, for CPUs with a lot of USART options, you should be able to arbitrarily assign ANY USART to ANY pre-defined serial port.
 
 <b>NOTE:</b>  you can use 'SERIAL_0_xxx' through 'SERIAL_3_xxx' which correspond to the Serial, Serial2, Serial3, and Serial4 objects, similar to the MEGA2560.  These are implemented in 'HardwareSerial.cpp'.  In the future, additional serial ports (up to 8) may be supported.
+<br>
+<br>
