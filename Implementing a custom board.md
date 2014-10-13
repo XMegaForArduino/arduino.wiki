@@ -102,3 +102,12 @@ Similarly, for CPUs with a lot of USART options, you should be able to arbitrari
 <b>NOTE:</b>  you can use 'SERIAL_0_xxx' through 'SERIAL_3_xxx' which correspond to the Serial, Serial2, Serial3, and Serial4 objects, similar to the MEGA2560.  These are implemented in 'HardwareSerial.cpp'.  In the future, additional serial ports (up to 8) may be supported.
 <br>
 <br>
+
+
+
+
+<br>
+## Additional Information
+<br>
+Additional information can be found in an article on the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
+<br>
