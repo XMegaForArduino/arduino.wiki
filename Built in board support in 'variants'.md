@@ -21,7 +21,7 @@ This is a generic implementation of the ATXMega128A1 processor.  Work in progres
 <br>
 ### cc0_atxmega_e5
 
-This is a specific board implementation for the [cc0 atxmega32e5 breakout board](https://www.tindie.com/products/andete/atxmega32e5-breakout-board/)
+This is a specific board implementation for the [cc0 atxmega32e5 breakout board](https://www.tindie.com/products/andete/atxmega32e5-breakout-board/), which (as it says on the tin) breaks out the atxmega32e5 pins as 2 rows of breadboard-compatible pins.  It also correctly handles the re-mapping of Port D (6,7) to the default serial port, which is broken out as an 'FTDI friend' compatible header.
 
 this is a work in progress
 
