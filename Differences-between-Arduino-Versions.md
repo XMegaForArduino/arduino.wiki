@@ -4,8 +4,19 @@ This project was originally developed for the Arduino 1.05 release.  Although it
 
 ## Arduino 1.06
 
+### Core and Variants<br>
 * boards.txt has minor differences.  The patch file 'patch.boards.txt' should work as-is
 * pins_arduino.h changes 'LED_BUILTIN' from uint8_t constant to '#define'
 * pins_arduino.h adds macro 'digitalPinToInterrupt(n)'
 * pins_arduino.h adds macros for SERIAL_PORT_MONITOR, SERIAL_PORT_HARDWARE, etc.
-* Arduino.h adds 'initVariant()' and 'atexit' (latter is a 'weak' function)
+* Arduino.h adds 'initVariant()' and 'atexit' (both are 'weak' functions)
+* main.c adds call to 'initVariant()' before optional USB init and call to 'setup()'
+* enhancement to String class (WString.h, WString.cpp)
+* enhancement to USBAPI.h, USBCore.cpp
+* Print.h adds 'write' overload for char * (vs ONLY uint8_t *)
+* Print.cpp minor edits, consistent with String enhancements
+* GPL license change (and header/source banner mods), including MIT --> GPL on IPAddress.h
+* partial re-write of CDC.cpp
+
+(project modified to reflect 1.06 changes, verified compatible with 1.05 IDE)
+
