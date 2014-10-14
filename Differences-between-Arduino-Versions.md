@@ -1,6 +1,6 @@
 # Differences between Arduino Versions
 
-This project was originally developed for the Arduino 1.05 release, but has been updated to be consistent with the source repository used by 1.06.  Although it is likely to work with the earlier releases, future releases may have specific requirements, new APIs, and bug fixes.  These will be described here for reference.
+This project was originally developed for the Arduino 1.05 release, but has been updated to be consistent with the source repository used by 1.06.  Although it is likely to work with the earlier releases, future releases may have specific requirements, new APIs, and bug fixes, and as such may require the newest IDE.  These version-related changes will be described here for reference.
 
 As additional IDE version-related updates are made, they will be documented here.
 
