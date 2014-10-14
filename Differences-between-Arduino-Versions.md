@@ -10,8 +10,8 @@ This project was originally developed for the Arduino 1.05 release.  Although it
 * pins_arduino.h adds macro 'digitalPinToInterrupt(n)'
 * pins_arduino.h adds macros for SERIAL_PORT_MONITOR, SERIAL_PORT_HARDWARE, etc.
 * Arduino.h adds 'initVariant()' and 'atexit' (both are 'weak' functions)
-* wiring_private.h adds definitions for EXTERNAL_INT_0 (etc.) and EXTERNAL_NUM_INTERRUPTS
-* main.c adds call to 'initVariant()' before optional USB init and call to 'setup()'
+* wiring_private.h has definitions for EXTERNAL_INT_0 (etc.) and EXTERNAL_NUM_INTERRUPTS (these are implemented in pins_arduino.h for the xmega)
+* main.c adds call to weak function 'initVariant()' before optional USB init and call to 'setup()'
 * enhancement to String class (WString.h, WString.cpp)
 * enhancement to USBAPI.h, USBCore.cpp
 * Print.h adds 'write' overload for char * (vs ONLY uint8_t *)
@@ -20,3 +20,9 @@ This project was originally developed for the Arduino 1.05 release.  Although it
 * partial re-write of CDC.cpp
 
 (project modified to reflect 1.06 changes, verified compatible with 1.05 IDE)
+
+## libraries<br>
+* SD library, modifies File.cpp and SD.h by removing File::~File() trivial implementation
+
+
+
