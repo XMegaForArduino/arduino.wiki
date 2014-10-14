@@ -1,8 +1,8 @@
 # Differences between Arduino Versions
 
-This project was originally developed for the Arduino 1.05 release.  Although it is likely to work with earlier releases, future releases may have specific requirements.  These will be described here.
+This project was originally developed for the Arduino 1.05 release, but has been updated to be consistent with the source repository used by 1.06.  Although it is likely to work with the earlier releases, future releases may have specific requirements, new APIs, and bug fixes.  These will be described here for reference.
 
-## Arduino 1.06
+## Relevant changes in Arduino 1.06
 
 ### Core and Variants<br>
 * boards.txt has minor differences.  The patch file 'patch.boards.txt' should work as-is
