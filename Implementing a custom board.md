@@ -16,6 +16,8 @@ Because your board is likely to map its analog and digital pins differently from
 * analogInputToDigitalPin - this converts an analog input index (such as '0' for A0) into the digital pin equivalent, which in the case of A0 would be the value of A0.
 * digitalPinHasPWM - returns a 'true' value if the specified digital pin ALSO supports PWM out.
 * USE_AREF - optional.  Use this if you map an appropriate analog pin to 'Aref' and want to use it in all of your 'analogRead()' conversions.  It will need to be assigned to the correct bit value for 'REFSEL'.  The default implementation uses Vcc for the conversion by measuring the internal Vcc/2 with a gain of 1/2 whenever this is not defined.
+* DEFAULT_TWI - normally defined as 'TWIC' to indicate that TWI on port C is to be used by default.  If not defined, TWIC will be assumed.
+* DEFAULT_SPI - normally defined as 'SPIC' to indicate that SPI on port C is to be used by default.  If not defined, 'SPIC' will be assumed.
 * SERIAL_n_xxx macros - these are described in their own section near the end and define the default serial port configuration.  XMega processors typically have 2 serial ports.  Some have more.
 * PR0, PR1 - the mapped digital pin numbers for PORTR pin 0 and 1.  These pins are special and may need to be treated differently within the 'core' code.
 * LED_BUILTIN - the pin on which the default LED is connected.  Typicall this is PR1.
