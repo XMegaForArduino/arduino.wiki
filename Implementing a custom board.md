@@ -15,6 +15,7 @@ Because your board is likely to map its analog and digital pins differently from
 * analogInputToAnalogPin - this macro converts an analog pin value such as 'A0' to a 0-15 index corresponding to the binary value needed to read an analog pin.  PA0 is 0, PA1, is 1, and so forth.  This must correlate to the correct pin mapping for the analog pins.  NOTE:  this implementation is optional if you use the default analog pin mapping of PA0-7 followed by PB0-7 (as applicable).
 * analogInputToDigitalPin - this converts an analog input index (such as '0' for A0) into the digital pin equivalent, which in the case of A0 would be the value of A0.
 * digitalPinHasPWM - returns a 'true' value if the specified digital pin ALSO supports PWM out.
+* USE_AREF - optional.  Use this if you map an appropriate analog pin to 'Aref' and want to use it in all of your 'analogRead()' conversions.  It will need to be assigned to the correct bit value for 'REFSEL'.  The default implementation uses Vcc for the conversion by measuring the internal Vcc/2 with a gain of 1/2 whenever this is not defined.
 * SERIAL_n_xxx macros - these are described in their own section near the end and define the default serial port configuration.  XMega processors typically have 2 serial ports.  Some have more.
 * PR0, PR1 - the mapped digital pin numbers for PORTR pin 0 and 1.  These pins are special and may need to be treated differently within the 'core' code.
 * LED_BUILTIN - the pin on which the default LED is connected.  Typicall this is PR1.
