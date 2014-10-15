@@ -8,6 +8,25 @@ Additionally, not all hardware will map I/O pins to the same peripherals.  In so
 <br>
 There is an open issue in 'issues' [Issue #7](https://github.com/XMegaForArduino/arduino/issues/7) that is basically a request for board support.  You can post your pin mapping here (along with a sub-directory name) to request support for your board.
 <br>
+## Items of particular importance in pins_arduino.h<br>
+Because your board is likely to map its analog and digital pins differently from the default, 'pins_arduino.h' allows you to change the digital pin mapping via 4 different arrays.  These are similar to the ones used in the ATMega Arduino code for the same purpose.  A short description of the primary elements follows:<br>
+* NUM_DIGITAL_PINS - this is a '#define' that indicates how many mapped digital pins there are, excluding analog inputs (which begin after the last mapped digital pin)
+* NUM_ANALOG_INPUTS - similarly, this describes how many mapped analog input pins there are
+* analogInputToAnalogPin - this macro converts an analog pin value such as 'A0' to a 0-15 index corresponding to the binary value needed to read an analog pin.  PA0 is 0, PA1, is 1, and so forth.  This must correlate to the correct pin mapping for the analog pins.
+* analogInputToDigitalPin - this converts an analog input index (such as '0' for A0) into the digital pin equivalent, which in the case of A0 would be the value of A0.
+* digitalPinHasPWM - returns a 'true' value if the specified digital pin ALSO supports PWM out.
+* SERIAL_n_xxx macros - these are described in their own section near the end and define the default serial port configuration.  XMega processors typically have 2 serial ports.  Some have more.
+* PR0, PR1 - the mapped digital pin numbers for PORTR pin 0 and 1.  These pins are special and may need to be treated differently within the 'core' code.
+* LED_BUILTIN - the pin on which the default LED is connected.  Typicall this is PR1.
+* port_to_mode_PGM, port_to_output_PGM, port_to_input_PGM - these arrays indicate which I/O port registers that the port index corresponds to.  The port indices are defined in 'Arduino.h'.  'Mode' registers indicate whether an I/O port is an input or an output.  The other 2 control the output value or allow you read the data on the corresponding pin.
+* digital_pin_to_control_PGM - an array of pin mode control register addresses (one entry per pin)
+* digital_pin_to_port_PGM - an array of indices into the 'port_to_xxx' arrays (one entry per pin)
+* digital_pin_to_bit_mask_PGM - an array of bitmasks corresponding to each pin.  this is typically 'or'd or 'and'd with one of the port registers to turn a bit on/off or read its value.
+* digital_pin_to_timer_PGM - an array of timer indices (defined in Arduino.h) that correspond to each pin, indicating whether or not that pin can create PWM output, and the timer that is used to create it.  If the pin cannot create PWM output, its value will be 'NOT_ON_TIMER'.  Otherwise it will be a valid timer index based on the CPU type.
+<br>
+All of the above must be correctly implemented for your board and CPU type in order for the implementation to work.
+<br>
+<br>
 <br>
 TODO:  expanded general description of how it works
 <br>
