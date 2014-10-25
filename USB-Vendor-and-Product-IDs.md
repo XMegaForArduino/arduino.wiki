@@ -22,3 +22,6 @@ However, you can't use the Arduino VID when distributing your own Arduino-compat
 <br>
 <br>
 <br>
+In conclusion, for TESTING PURPOSES ONLY, some of the header files in this repository may contain vendor and
+product IDs that correspond to an existing Arduino product.  Remember, it is for TESTING ONLY.  DO NOT SHIP ANY PRODUCTS WITH THESE IDS IN THEM!  I don't know of any way short of requiring you to manually edit the files in order to get them to work, where you HAVE to read the disclaimer and/or edit them to suit your own product.  So please don't force me to do things like that as it makes testing and compiling for experimental purposes a LOT more difficult, ok?
+
