@@ -11,10 +11,14 @@ Some time ago, Adafruit created an FAQ on the Uno, with a large section regardin
 https://learn.adafruit.com/arduino-tips-tricks-and-techniques/arduino-uno-faq
 
 Their comments were basically:<br>
+<br>
 If you want to make your own Arduino-compatible board, you have a few choices:<br>
 * Don't use an 8u2, go with an FTDI chip instead that comes with a VID<br>
 * If you're planning to make more than one board for your personal use, you will have to purchase a VID from USB IF for a one time $2000 fee [NOTE:  this is now $5000]<br>
 * If you're making a single board for your own experimentation, you can pick a VID/PID that doesn't interfere with any devices on your computer and substitute those in<br>
 * You can purchase licenses for single VID/PID pairs from companies that develop USB devices (we dont have any specific links at the moment)<br>
+<br>
 However, you can't use the Arduino VID when distributing your own Arduino-compatibles!<br>
-
+<br>
+<br>
+<br>
