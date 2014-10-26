@@ -21,6 +21,14 @@ If you want to make your own Arduino-compatible board, you have a few choices:<b
 However, you can't use the Arduino VID when distributing your own Arduino-compatibles!<br>
 <br>
 <br>
+A presentation was done 2 years ago at the Open Hardware Summit.  Here is a
+[PDF Slideshow](http://2012.oshwa.org/files/2012/07/USBID-v1.1-oct9.pdf)
+summarizing the main points.<br>
+<br>
+There is also an interesting summary page at
+[OSHWA.ORG](http://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/)<br>
+<br>
+<br>
 <br>
 In conclusion, for TESTING PURPOSES ONLY, some of the header files in this repository may contain vendor and
 product IDs that correspond to an existing Arduino product.  Remember, it is for TESTING ONLY.  DO NOT SHIP ANY PRODUCTS WITH THESE IDS IN THEM!  I don't know of any way short of requiring you to manually edit the files in order to get them to work, where you HAVE to read the disclaimer and/or edit them to suit your own product.  So please don't force me to do things like that as it makes testing and compiling for experimental purposes a LOT more difficult, ok?
