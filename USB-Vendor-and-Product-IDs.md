@@ -31,7 +31,11 @@ There is also an interesting summary page at
 [OSHWA.ORG](http://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/)<br>
 <br>
 <br>
+One company (voti.nl) was selling VID/PID combinations.  This was stopped by the USB-IF early in
+2010.  A quote from an [archived page](http://web.archive.org/web/20100330044118/http://www.voti.nl/docs/usb-pid.html) is as follows:<br>
+`
+I (and some other online shops) used to sell PID blocks, to be used with the VID we (each) bought from usb.org. That organisation sent me some threatening letters, demanding me to stop this activity. I don't think they are within their right to do so, but I don't want to be involved a long lawsuit, so I stopped selling PID blocks. At this moment (2008) I don't know of any other shops that still sell ID blocks, so I assume they received the same letter and reacted the same.`
+<br>
 <br>
 In conclusion, for TESTING PURPOSES ONLY, some of the header files in this repository may contain vendor and
 product IDs that correspond to an existing Arduino product.  Remember, it is for TESTING ONLY.  DO NOT SHIP ANY PRODUCTS WITH THESE IDS IN THEM!  I don't know of any way short of requiring you to manually edit the files in order to get them to work, where you HAVE to read the disclaimer and/or edit them to suit your own product.  So please don't force me to do things like that as it makes testing and compiling for experimental purposes a LOT more difficult, ok?
-
