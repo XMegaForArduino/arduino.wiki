@@ -1,5 +1,7 @@
 This is the 'arduino' directory for the XMega For Arduino project, hosted on github.
 
+The page index to the right has numbers on the page descriptions so I can force the order of their appearance.  The page on USB Vendor and Product IDs is at the TOP for a very good reason.
+
 The purpose of this project is to provide 'board support' for ATMel ATXMega processors,
 specifically the ATXMega64D4 processor.  Support for ATXMega128A1 is on-going.  Other processors
 can be supported in the future.  If you want to commit changes, fixes, or become a committer for
