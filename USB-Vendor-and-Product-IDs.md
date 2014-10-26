@@ -39,4 +39,5 @@ One company (voti.nl) was selling VID/PID combinations.  This was stopped by the
 <br>
 <br>
 In conclusion, for TESTING PURPOSES ONLY, some of the header files in this repository may contain vendor and
-product IDs that correspond to an existing Arduino product.  Remember, it is for TESTING ONLY.  DO NOT SHIP ANY PRODUCTS WITH THESE IDS IN THEM!  I don't know of any way short of requiring you to manually edit the files in order to get them to work, where you HAVE to read the disclaimer and/or edit them to suit your own product.  So please don't force me to do things like that as it makes testing and compiling for experimental purposes a LOT more difficult, ok?
+product IDs that correspond to an existing Arduino product.  Remember, it is for TESTING ONLY.  DO NOT SHIP ANY PRODUCTS WITH THESE IDS IN THEM!  The Arduino implementation more or less requires that these IDs be
+'hard-coded' into 'pins_arduino.h'.  I don't know of any other way to ensure compliance than to simply ASK everyone NOT to use those IDs, short of requiring EVERYONE to manually edit the files in order to get them to work, so that you would HAVE to read the disclaimer and/or edit them to suit your own product.  So please don't force me to do things like that as it makes testing and compiling for experimental purposes a LOT more difficult, ok?
