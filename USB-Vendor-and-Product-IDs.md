@@ -32,13 +32,9 @@ There is also an interesting summary page at
 <br>
 <br>
 One company (voti.nl) was selling VID/PID combinations.  This was stopped by the USB-IF back in 2008.  A quote from an [archived page](http://web.archive.org/web/20100330044118/http://www.voti.nl/docs/usb-pid.html) is as follows:<br>
-> I (and some other online shops) used to sell PID blocks, to be used with the
-> VID we (each) bought from usb.org. That organisation sent me some threatening
-> letters, demanding me to stop this activity. I don't think they are within their
-> right to do so, but I don't want to be involved a long lawsuit, so I stopped
-> selling PID blocks. At this moment (2008) I don't know of any other shops that
-> still sell ID blocks, so I assume they received the same letter and reacted
-> the same.
+> I (and some other online shops) used to sell PID blocks, to be used with the VID we (each) bought from usb.org. That organisation sent me some threatening letters, demanding me to stop this activity. I don't think they are within their right to do so, but I don't want to be involved a long lawsuit, so I stopped selling PID blocks. At this moment (2008) I don't know of any other shops that still sell ID blocks, so I assume they received the same letter and reacted the same.
+
+<br>
 <br>
 <br>
 <br>
