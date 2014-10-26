@@ -20,6 +20,8 @@ If you want to make your own Arduino-compatible board, you have a few choices:<b
 
 However, you can't use the Arduino VID when distributing your own Arduino-compatibles!<br>
 <br>
+**NOTE** this really HURTS when your ATXMega has a built-in USB port, such as the ATXMega128A1U.<br>
+<br>
 <br>
 A presentation was done 2 years ago at the Open Hardware Summit.  Here is a
 [PDF Slideshow](http://2012.oshwa.org/files/2012/07/USBID-v1.1-oct9.pdf)
