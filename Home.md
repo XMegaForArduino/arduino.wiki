@@ -21,4 +21,4 @@ directories (or copying the files directly) within the arduino environment.
 
 Explicit instructions on setting this up to be provided at some point in the near future.  For now, it is documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
 
-For more information, visit the [S.F.T. Inc. xmega64d4 project page](http://mrp3.com/xmega64d4.html)
+For more information, visit the [S.F.T. Inc. xmega64d4 project page](http://mrp3.com/xmega64d4.html) or the [XMega For Arduino github website](http://xmegaforarduino.github.io).
