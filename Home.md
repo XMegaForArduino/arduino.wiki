@@ -19,6 +19,7 @@ available for user code space.  This project has specifically been designed to a
 the Arduino IDE 'as-is', by simply using symbolic links to point to the 'cores' and 'variants'
 directories (or copying the files directly) within the arduino environment.
 
-Explicit instructions on setting this up to be provided at some point in the near future.  For now, it is documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
+Basic (summarized) instructions for modifying the Arduino IDE can be found on the page titled [Modifying the existing Arduino IDE](https://github.com/XMegaForArduino/arduino/wiki/Modifying-the-existing-Arduino-IDE). It is also (somewhat) documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
 
 For more information, visit the [S.F.T. Inc. xmega64d4 project page](http://mrp3.com/xmega64d4.html) or the [XMega For Arduino github website](http://xmegaforarduino.github.io).
+
