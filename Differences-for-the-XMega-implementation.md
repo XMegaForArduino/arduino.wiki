@@ -5,6 +5,7 @@ There are a few API changes that had to be made to support the XMega processors.
 ### attachInterrupt
 
 For the XMega, the attachInterrupt function is now defined as follows:<br>
+
     void attachInterrupt(uint8_t interruptNum, void (*)(void), int mode);
 
 For C++ code, the 'mode' parameter gets a default value of 0.<br>
@@ -17,6 +18,7 @@ Typical usage:<br>
                     | INT_MODE_PRI_DEFAULT);                        interrupt priority, default is 'high' (optional)
 
 The 'interruptNum' constants are in pins_arduino.h, typically defined similar to:<br>
+
     #define PORTD_INT0  0
     #define PORTD_INT1  1
     #define PORTC_INT0  2
@@ -49,6 +51,7 @@ The 'mode' parameter uses the following constants from 'Arduino.h':<br>
     #define INT_MODE_PIN_DEFAULT    0
 
 Multiple pins can be specified for interrupts.  These are 'or'd with the following trigger types:<br>
+
     #define LOW  0x0
     #define HIGH 0x1
     #define CHANGE 2
