@@ -78,6 +78,6 @@ To correctly apply a patch using the supplied patch files, you will need the 'pa
 
 * Change the working directory to the root of the Arduino IDE, namely /usr/local/arduino (or similar) as described above<br>Under Cygwin, this is likely to be something like<br>    /cygdrive/C/Program\ Files/Arduino
 * Apply the 'boards.txt' patch as follows:<br>    patch -p0 <boards.txt.patch
-* Apply the 'avrdude.conf' patch as follows (use the correct version):<br>    patch -p0 <patch-avrdude.5.11-avrdude.conf (for avrdude 5.11)<br>    - or -<br>    patch -p0 <patch-avrdude.6.1-avrdude.conf (for version 6.1)
+* Apply the 'avrdude.conf' patch as follows (use the correct version):<br>    patch -p0 &lt;patch-avrdude.5.11-avrdude.conf (for avrdude 5.11)<br>    - or -<br>    patch -p0 &lt;patch-avrdude.6.1-avrdude.conf (for version 6.1)
 * 'Your Mileage May Vary' if you've modified the files or have different avrdude.conf files than the ones I created patch files for
 
