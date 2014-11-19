@@ -87,11 +87,10 @@ To correctly apply a patch using the supplied patch files, you will need the 'pa
 ### The 'WinAVR' sub-project under 'patches'
 
 Under the 'patches' repository there is a 'work in progress' project to support xmega processors under Windows, located at the following URL:<br>
-  https://github.com/XMegaForArduino/patches/tree/master/WinAVR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;https://github.com/XMegaForArduino/patches/tree/master/WinAVR<br>
 
 This project is basically MY attempt to build all of the patched compiler+tools binaries (and avrdude) using the latest available stuff and my 'xmega' patches [as needed].
 
 At this point the plans are to create an installer that will overwrite the 2008 WinAVR binaries with updated and patched binaries that support xmega (and are also 'new' and 'improved').  Currently the project will build under cygwin and install to '/usr/local'.  However, making this work with the Arduino environment would require quite a bit of manual effort (hence the installer), and since I would be able to install the xmega core and variants (and patch up 'boards.txt') wouldn't it make total sense to just do it all in one shot?
 
 So basically THAT is the plan for the future.  In the mean time, you're more or less on your own.  Building these applications under Cygwin is (unfortunately) PAINFULLY slow.  This seems to be the fault of Windows, since SUA aka SFU aka Interix has the SAME! PROBLEM! with configuration scripts and compiling performance that Cygwin does.  (The problem appears to be the way Windows handles program startup).  Since every OTHER OS type out there (which are vastly '*nix' variants or derivatives, including OSX) rapidly load and run applications out of need, because of the signficant use of I/O piping (it's part of the original philosophy after all, 'lots of lightweight trivial utilities'), the configure scripts and compiles go MUCH quicker than under Windows.  And since both Cygwin AND Microsoft's 'Services For Unix' have the SAME problem, I can only surmise that it's a basic design flaw within the Windows kernel that causes the slowness.  You'll just have to live with it, unfortunately.
-
