@@ -63,7 +63,7 @@ Multiple pins can be specified for interrupts.  These are 'or'd with the followi
 
 ***
 
-### uint8_t readCalibrationData
+### readCalibrationData
 
 The 'readCalibrationData' function returns store calibration data.  It is XMega-specific and necessary for features like the A:D converter.<br>
 
