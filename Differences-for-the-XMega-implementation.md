@@ -12,11 +12,11 @@ For C++ code, the 'mode' parameter gets a default value of 0.<br>
 
 Typical usage:<br>
 
-    attachInterrupt(PORTD_INT0,                                     the specific interrupt vector - see pins_arduino.h
-                    my_callback,                                    user-defined callback function
-                    RISING                                          interrupt mode (can be LOW, HIGH, RISING, FALLING, CHANGE)
-                    | INT_MODE_PIN_DEFAULT                          the pin(s) to assign to this interrupt, or default pin 2
-                    | INT_MODE_PRI_DEFAULT);                        interrupt priority, default is 'high' (optional)
+    attachInterrupt(PORTD_INT0,              // the specific interrupt vector - see pins_arduino.h
+                    my_callback,             // user-defined callback function
+                    RISING                   // interrupt mode (can be LOW, HIGH, RISING, FALLING, CHANGE)
+                    | INT_MODE_PIN_DEFAULT   // the pin(s) to assign to this interrupt, or default pin 2
+                    | INT_MODE_PRI_DEFAULT); // interrupt priority, default is 'high' (optional)
 
 The 'interruptNum' constants are in pins_arduino.h, typically defined similar to:<br>
 
