@@ -52,12 +52,12 @@ A typical 'boards.txt' entry might look like this:
 The 'xmega64d4' prefix identifies this as a unique board type.<br>
 The '.name' entry is the name used in the 'Tools / Board' menu<br>
 The '.upload.protocol' entry identifies the flash protocol (arduino or wiring)<br>
-The '.upload.maximum_size' entry identifies the flash image size
-The '.upload.speed' entry identifies the baud rate (115k for xmega)
-The '.build.mcu' entry identifies the correct CPU for gcc
-The '.build.f_cpu' entry assigns 'F_CPU' for the CPU frequency (in Hz)
-The '.build.core' entry assigns the correct 'core' implementation (xmega)
-The '.build.variant' entry assignes the correct 'variant'.  In this case, xmega64d4.
+The '.upload.maximum_size' entry identifies the flash image size<br>
+The '.upload.speed' entry identifies the baud rate (115k for xmega)<br>
+The '.build.mcu' entry identifies the correct CPU for gcc<br>
+The '.build.f_cpu' entry assigns 'F_CPU' for the CPU frequency (in Hz)<br>
+The '.build.core' entry assigns the correct 'core' implementation (xmega)<br>
+The '.build.variant' entry assignes the correct 'variant'.  In this case, xmega64d4.<br>
 
 
 ***
@@ -68,4 +68,3 @@ The '.build.variant' entry assignes the correct 'variant'.  In this case, xmega6
 * Create symbolic links for (or copy, on windows) the 'cores' and 'variants' trees from 'XMega For Arduino'
 * Apply patches for compilers and tools (including 'avrdude') as needed<br>NOTE: this may require some significant effort on your part
 * Re-start the Arduino IDE. New board types should now be visible (and fully supported)
-
