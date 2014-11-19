@@ -11,6 +11,7 @@ For the XMega, the attachInterrupt function is now defined as follows:<br>
 For C++ code, the 'mode' parameter gets a default value of 0.<br>
 
 Typical usage:<br>
+
     attachInterrupt(PORTD_INT0,                                     the specific interrupt vector - see pins_arduino.h
                     my_callback,                                    user-defined callback function
                     RISING                                          interrupt mode (can be LOW, HIGH, RISING, FALLING, CHANGE)
