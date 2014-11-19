@@ -2,6 +2,8 @@
 
 There are a few API changes that had to be made to support the XMega processors.
 
+***
+
 ### attachInterrupt
 
 For the XMega, the attachInterrupt function is now defined as follows:<br>
@@ -58,4 +60,49 @@ Multiple pins can be specified for interrupts.  These are 'or'd with the followi
     #define CHANGE 2
     #define FALLING 3
     #define RISING 4
+
+***
+
+### uint8_t readCalibrationData
+
+The 'readCalibrationData' function returns store calibration data.  It is XMega-specific and necessary for features like the A:D converter.<br>
+
+The function is defined as:<br>
+
+    uint8_t readCalibrationData(uint16_t iIndex);
+
+where 'iIndex' is the index within the 'calibration data' that was stored during manufacturing.
+
+Typical 'iIndex' values can be found in the appropriate avr 'io' header file.  These need to be cast from 'const void *' to an unsigned short integer, as follows:<br>
+
+    readCalibrationData((uint16_t)&PRODSIGNATURES_ADCACAL0);
+
+For the ATXMega32E5, the 'product signatures' are defined as follows (from iox32e5.h):
+
+    /* NVM_PROD_SIGNATURES - Production Signatures */
+    #define PRODSIGNATURES_RCOSC8M  _SFR_MEM8(0x0000)
+    #define PRODSIGNATURES_RCOSC32K  _SFR_MEM8(0x0002)
+    #define PRODSIGNATURES_RCOSC32M  _SFR_MEM8(0x0003)
+    #define PRODSIGNATURES_RCOSC32MA  _SFR_MEM8(0x0004)
+    #define PRODSIGNATURES_LOTNUM0  _SFR_MEM8(0x0008)
+    #define PRODSIGNATURES_LOTNUM1  _SFR_MEM8(0x0009)
+    #define PRODSIGNATURES_LOTNUM2  _SFR_MEM8(0x000A)
+    #define PRODSIGNATURES_LOTNUM3  _SFR_MEM8(0x000B)
+    #define PRODSIGNATURES_LOTNUM4  _SFR_MEM8(0x000C)
+    #define PRODSIGNATURES_LOTNUM5  _SFR_MEM8(0x000D)
+    #define PRODSIGNATURES_WAFNUM  _SFR_MEM8(0x0010)
+    #define PRODSIGNATURES_COORDX0  _SFR_MEM8(0x0012)
+    #define PRODSIGNATURES_COORDX1  _SFR_MEM8(0x0013)
+    #define PRODSIGNATURES_COORDY0  _SFR_MEM8(0x0014)
+    #define PRODSIGNATURES_COORDY1  _SFR_MEM8(0x0015)
+    #define PRODSIGNATURES_ADCACAL0  _SFR_MEM8(0x0020)
+    #define PRODSIGNATURES_ADCACAL1  _SFR_MEM8(0x0021)
+    #define PRODSIGNATURES_ACACURRCAL  _SFR_MEM8(0x0028)
+    #define PRODSIGNATURES_TEMPSENSE0  _SFR_MEM8(0x002E)
+    #define PRODSIGNATURES_TEMPSENSE1  _SFR_MEM8(0x002F)
+    #define PRODSIGNATURES_DACA0OFFCAL  _SFR_MEM8(0x0030)
+    #define PRODSIGNATURES_DACA0GAINCAL  _SFR_MEM8(0x0031)
+    #define PRODSIGNATURES_DACA1OFFCAL  _SFR_MEM8(0x0034)
+    #define PRODSIGNATURES_DACA1GAINCAL  _SFR_MEM8(0x0035)
+
 
