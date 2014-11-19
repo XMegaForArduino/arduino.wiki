@@ -26,7 +26,39 @@ The Arduino consists of some specific directories that contain information about
                 +-----  xmega128a1  -  added (symlink or copy)
                   etc.
 
+The 'cores' sub-directory is what it says on the tin.  It contains the 'core' files for a series of processors or board types, implementing the startup code and basic peripheral support (digital and analog I/O, interrupts, hardware serial, etc.).  The xmega is different enough that it cannot use the existing 'core' support code.
+
 In the case of the 'avrdude.conf' file, it is typically in /usr/local/etc or /usr/etc depending on your OS.  For Windows, it will be in the 'hardware/tools/avr/etc' directory (on non-windows OSs the 'hardware/tools/avr' directory is typically a symbolic link to /usr or /usr/local depending on where avrdude stores the avrdude.conf file).
+
+
+***
+
+### The 'boards.txt' file
+
+The 'boards.txt' file is located in the 'hardware/arduino' directory (as described above).  It contains one set of entries for each 'board type' described in the file.  These are the board types that show up when you use the 'Tools / Board' menu in the Arduino IDE, in case you ever wondered where all of those come from.
+
+A typical 'boards.txt' entry might look like this:
+
+    xmega64d4.name=ATXMega64D4
+    
+    xmega64d4.upload.protocol=arduino
+    xmega64d4.upload.maximum_size=65536
+    xmega64d4.upload.speed=115200
+    xmega64d4.build.mcu=atxmega64d4
+    xmega64d4.build.f_cpu=32000000L
+    xmega64d4.build.core=xmega
+    xmega64d4.build.variant=xmega64d4
+
+The 'xmega64d4' prefix identifies this as a unique board type.<br>
+The '.name' entry is the name used in the 'Tools / Board' menu<br>
+The '.upload.protocol' entry identifies the flash protocol (arduino or wiring)<br>
+The '.upload.maximum_size' entry identifies the flash image size
+The '.upload.speed' entry identifies the baud rate (115k for xmega)
+The '.build.mcu' entry identifies the correct CPU for gcc
+The '.build.f_cpu' entry assigns 'F_CPU' for the CPU frequency (in Hz)
+The '.build.core' entry assigns the correct 'core' implementation (xmega)
+The '.build.variant' entry assignes the correct 'variant'.  In this case, xmega64d4.
+
 
 ***
 
