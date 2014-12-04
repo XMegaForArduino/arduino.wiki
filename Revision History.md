@@ -2,6 +2,7 @@
 
 Major updates and important milestones will be documented here
 
+* 12/4/2014 - USB 'work in progress', Issue #22 fixed, universal bootloader for E5
 * 10/4/2014 - created organization and repository
 * 10/12/2014 - added initial (incomplete) support for 'E5' processor and more than 2 serial ports
 * 10/14/2014 - added History page, updated source to be consistent with Arduino 1.06
