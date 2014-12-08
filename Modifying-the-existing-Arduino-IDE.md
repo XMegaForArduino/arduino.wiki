@@ -59,6 +59,16 @@ The '.build.f_cpu' entry assigns 'F_CPU' for the CPU frequency (in Hz)<br>
 The '.build.core' entry assigns the correct 'core' implementation (xmega)<br>
 The '.build.variant' entry assignes the correct 'variant'.  In this case, xmega64d4.<br>
 
+additional entries for USB might include
+
+    xmega64d4.build.vid=0xVVVV
+    xmega64d4.build.pid=0xPPPP
+
+where
+
+&nbsp;&nbsp;'0xVVVV' is the vendor ID assigned to your project, and<br>
+&nbsp;&nbsp;'0xPPPP' is the product ID you have assigned to this project<br>
+
 
 ***
 
