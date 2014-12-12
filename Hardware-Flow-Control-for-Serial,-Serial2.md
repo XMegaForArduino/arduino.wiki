@@ -9,7 +9,8 @@ The macros are set up as follows:<br>
 * SERIAL_n_CTS_PIN_INDEX - the 'pin index' (0 through 7) on the port specified by 'SERIAL_n_CTS_PORT_NAME'.
 
 <br>
-Typical usage:<br>
+Typical usage:
+
     // RTS(DTR) on port D pin 0
     #define SERIAL_0_RTS_PORT_NAME PORTD
     #define SERIAL_0_RTS_PIN_INDEX 0
@@ -17,5 +18,6 @@ Typical usage:<br>
     // CTS on port D pin 1
     #define SERIAL_0_CTS_PORT_NAME PORTD
     #define SERIAL_0_CTS_PIN_INDEX 1
+
 <br>
 
