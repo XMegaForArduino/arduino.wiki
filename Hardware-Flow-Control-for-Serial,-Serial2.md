@@ -7,6 +7,7 @@ The macros are set up as follows:<br>
 * SERIAL_n_RTS_PIN_INDEX - the 'pin index' (0 through 7) on the port specified by 'SERIAL_n_RTS_PORT_NAME'
 * SERIAL_n_CTS_PORT_NAME - the port name for the 'CTS' input ('DTR' out for sender)<br>This will connect to the 'CTS' out (aka 'DTR') on the receiving serial port.  It is active low.  A high input tells the XMega firmware to stop sending.<br>CTS high to low transition causes an interrupt that may result in serial I/O (for faster response times).
 * SERIAL_n_CTS_PIN_INDEX - the 'pin index' (0 through 7) on the port specified by 'SERIAL_n_CTS_PORT_NAME'.
+
 <br>
 Typical usage:<br>
     // RTS(DTR) on port D pin 0
