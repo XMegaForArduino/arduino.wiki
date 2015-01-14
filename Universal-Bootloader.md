@@ -3,9 +3,9 @@
 The 'bootloaders/xmega' directory contains a 'universal' bootloader that can support either the 'arduino' or the 'wiring' flash protocol.  Plans are to extend this to also support USB for specific devices.
 
 Using the universal bootloader is relatively straightforward.  As an example the bootloaders/xmega64d4 directory contains 3 files:<br>
-&nbsp;&nbsp;Makefile - the device-specific make file
-&nbsp;&nbsp;flash.xmega.sh - a sample shell script to flash 'user' hex images (modify for your OS)
-&nbsp;&nbsp;README - a description of the basic build/flash process for the bootloader
+&nbsp;&nbsp;Makefile - the device-specific make file<br>
+&nbsp;&nbsp;flash.xmega.sh - a sample shell script to flash 'user' hex images (modify for your OS)<br>
+&nbsp;&nbsp;README - a description of the basic build/flash process for the bootloader<br>
 
 'Makefile' contains two definitions that define the CPU for the bootloader, and the CPU target for the compiler.  Typically they are defined as follows:
 
