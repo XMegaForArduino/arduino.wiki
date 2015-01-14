@@ -23,10 +23,11 @@ The 'bootloaders/xmega/Makefile' contains a large number of standard definitions
 
 The basic process to support new processors would be:
 
-1. Copy the files from a similar CPU's directory into a new directory, with a name similar to the bootloader (such as 'xmega32a4').
-2. Modify 'Makefile' and 'flash.xmega.sh' accordingly
+1. Copy the files from a similar CPU's directory into a new directory, with a name similar to the bootloader target (such as 'bootloaders/xmega32a4').
+2. Modify 'Makefile' and 'flash.xmega.sh' accordingly, within the new directory
 
-Then you can use 'make' and 'make flashboot' to build the bootloader (and flash it with an AVRISPMkII).
+Then you can use 'make' (and 'make flashboot') within the new directory to build the bootloader (and optionally flash it with an AVRISPMkII).
 
 Keep in mind that the xmega processors use a PDI interface, which has a similar 3x2 pin configuration as the ISP header for ATmega processors.  The protocol, however, is completely different.  The AVRISPMkII is a programmer that supports both ISP and PDI, and works well with avrdude [as long as you use the most recent firmware on the AVRISPMkII - ATMel Studio can upgrade it].
 
+The universal bootloader attempts to be as 'arduino compatible' as possible.  The bootloader was derived from multiple Arduino bootloaders and is therefore under the same (GPL) license as the Arduino bootloaders.
