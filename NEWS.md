@@ -1,8 +1,9 @@
 # News
 
+1/14/2015 - commit for updated HardwareSerial, updated bootloader code, and other fixes associated with ongoing effort for USB and E5 PWM (which is better but still isn't working properly).  USB and E5 PWM still 'work in progress'.
+
 1/14/2015 - added requirement for new definition for 'SERIAL_n_' macros, specifically 'USARTnn_VECTOR_EXISTS'.  This definition must be added to the appropriate section in 'pins_arduino.h' to support 'buffer full' conditions properly.  This modification allows the 'write' function to be called with interrupts disabled, which can help with debugging.  A 'buffer full' condition with a serial write would otherwise hang everything.  Unfortunately it means modifying all of the 'pins_arduino.h' files accordingly, though the change is small.
 
-1/14/2015 - USB support is STILL 'a work in progress', along with PWM compatibility for E5 processors.
 
 12/4/2014 - fixed some wrong definitions in wiring.c [issue #22](https://github.com/XMegaForArduino/arduino/issues/22)
 
