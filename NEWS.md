@@ -1,5 +1,7 @@
 # News
 
+6/19/2015 - added some API functions. one does differential A:D measurements. implemented 'analogReference()'.  Added 2 functions for efficient wait states, 'wait_for_interrupt()' and 'low_power_delay()', that take advantage of 'IDLE' sleep mode.  These last two functions could make average CPU current drop significantly, nice for battery operated projects and other things that need VERY low power consumption.
+
 3/13/2015 - happy Friday the 13th!  USB dev has been stalled due to problems with the header files (now fixed, reported for avr-libc), and the need to (basically) COMPLETELY re-write the USB code from scratch.
 
 1/14/2015 - commit for updated HardwareSerial, updated bootloader code, and other fixes associated with ongoing effort for USB and E5 PWM (which is better but still isn't working properly).  USB and E5 PWM still 'work in progress'.
