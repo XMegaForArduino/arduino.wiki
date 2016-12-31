@@ -25,6 +25,11 @@ As additional IDE version-related updates are made, they will be documented here
 
 ## libraries<br>
 * SD library, modifies File.cpp and SD.h by removing File::~File() trivial implementation
+* XWire library, adds support for multiple TWI interfaces using parameterized constructor, and also adds a 'TWI_t *' as the first parameter to the 'twi_XXX' utility functions defined/implemented by twi.c, twi.h in the 'utility' directory.
+
+
+## NOTES on more recent IDE versions
+Because of the 'infighting' that had been going on over at Arduino.cc regarding the software and "who has the rights", etc. I have not done ANYTHING with respect to porting XMegaForArduino over to the latest IDE.  Once it has become obvious that there are no 'code in flux' issues that would cause me to waste my time, AND the various Linux distros and BSD ports are consistent in the compilers and tools being used, I'll once again make sure that the code is compatible with the latest versions.  Until then, you can still download the 1.06 IDE and do the code patches based on the [patch tree](/XMegaForArduino/patch)
 
 
 
