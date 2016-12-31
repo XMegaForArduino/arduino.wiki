@@ -105,6 +105,7 @@ For the ATXMega32E5, the 'product signatures' are defined as follows (from iox32
     #define PRODSIGNATURES_DACA1OFFCAL  _SFR_MEM8(0x0034)
     #define PRODSIGNATURES_DACA1GAINCAL  _SFR_MEM8(0x0035)
 
+***
 
 ### wait_for_interrupt
 
@@ -114,6 +115,7 @@ It is implemented as:<br>
 
     void wait_for_interrupt(void);
 
+***
 
 ### low_power_delay
 
@@ -125,4 +127,5 @@ It is implented as:<br>
 
 where 'ms' is the number of milliseconds to delay.  Since the system timer creates interrupts, there should be no deviation in actual performance between using 'delay' or 'low_power_delay' (other than the reduction in current consumption).<br>
 
+***
 
