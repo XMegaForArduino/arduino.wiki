@@ -30,4 +30,12 @@ Then you can use 'make' (and 'make flashboot') within the new directory to build
 
 Keep in mind that the xmega processors use a PDI interface, which has a similar 3x2 pin configuration as the ISP header for ATmega processors.  The protocol, however, is completely different.  The AVRISPMkII is a programmer that supports both ISP and PDI, and works well with avrdude [as long as you use the most recent firmware on the AVRISPMkII - ATMel Studio can upgrade it].
 
+***
+
+****NOTES ON AVRISPMkII:<br>
+It appears that ATMel no longer sells the AVRISPMkII.  However, I have found supplies of them, apparently clones, from various sources (E-bay being one place to look).  Additionally, there are still existing projects like [This one](sowbug/avr-programmer) and firmware for it (that claims XMega support) [HERE](abcminiuser/lufa/tree/master/Projects/AVRISP-MKII).  Hopefully this will help to keep it alive, since it's a convenient (and inexpensive) way to program things with the PDI interface.
+
+***
+
+****Final Comments<br>
 The universal bootloader attempts to be as 'arduino compatible' as possible.  The bootloader was derived from multiple Arduino bootloaders and is therefore under the same (GPL) license as the Arduino bootloaders.
