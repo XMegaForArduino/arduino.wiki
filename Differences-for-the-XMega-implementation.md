@@ -77,7 +77,7 @@ Typical 'iIndex' values can be found in the appropriate avr 'io' header file.  T
 
     readCalibrationData((uint16_t)&PRODSIGNATURES_ADCACAL0);
 
-For the ATXMega32E5, the 'product signatures' are defined as follows (from iox32e5.h):
+For the ATXMega32E5, the 'product signatures' are defined as follows (from iox32e5.h):<br>
 
     /* NVM_PROD_SIGNATURES - Production Signatures */
     #define PRODSIGNATURES_RCOSC8M  _SFR_MEM8(0x0000)
@@ -104,5 +104,25 @@ For the ATXMega32E5, the 'product signatures' are defined as follows (from iox32
     #define PRODSIGNATURES_DACA0GAINCAL  _SFR_MEM8(0x0031)
     #define PRODSIGNATURES_DACA1OFFCAL  _SFR_MEM8(0x0034)
     #define PRODSIGNATURES_DACA1GAINCAL  _SFR_MEM8(0x0035)
+
+
+### wait_for_interrupt
+
+The 'wait_for_interrupt' function does what it says on the tin:  It waits for an interrupt to occur, and after the ISR returns, it returns control to the calling function.  This trick is performed by using one of the XMega's "sleep" modes, which can reduce overall current consumption.<br>
+
+It is implemented as:<br>
+
+    void wait_for_interrupt(void);
+
+
+### low_power_delay
+
+The 'low_power_delay' function is identical to the built-in 'delay' function, except that it makes use of one of the XMega's "sleep" modes, which can reduce overall current consumption.<br>
+
+It is implented as:<br>
+
+    void low_power_delay(unsigned long ms);
+
+where 'ms' is the number of milliseconds to delay.  Since the system timer creates interrupts, there should be no deviation in actual performance between using 'delay' or 'low_power_delay' (other than the reduction in current consumption).<br>
 
 
