@@ -32,10 +32,10 @@ Keep in mind that the xmega processors use a PDI interface, which has a similar 
 
 ***
 
-****NOTES ON AVRISPMkII:<br>
+**NOTES ON AVRISPMkII:**<br>
 It appears that ATMel no longer sells the AVRISPMkII.  However, I have found supplies of them, apparently clones, from various sources (E-bay being one place to look).  Additionally, there are still existing projects like [This one](sowbug/avr-programmer) and firmware for it (that claims XMega support) [HERE](abcminiuser/lufa/tree/master/Projects/AVRISP-MKII).  Hopefully this will help to keep it alive, since it's a convenient (and inexpensive) way to program things with the PDI interface.
 
 ***
 
-****Final Comments<br>
+**Final Comments**<br>
 The universal bootloader attempts to be as 'arduino compatible' as possible.  The bootloader was derived from multiple Arduino bootloaders and is therefore under the same (GPL) license as the Arduino bootloaders.
