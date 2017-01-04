@@ -29,7 +29,6 @@ As additional IDE version-related updates are made, they will be documented here
 
 
 ## NOTES on more recent IDE versions
-Because of the 'infighting' that had been going on over at Arduino.cc regarding the software and "who has the rights", etc. I have not done ANYTHING with respect to porting XMegaForArduino over to the latest IDE.  Once it has become obvious that there are no 'code in flux' issues that would cause me to waste my time, AND the various Linux distros and BSD ports are consistent in the compilers and tools being used, I'll once again make sure that the code is compatible with the latest versions.  Until then, you can still download the 1.06 IDE and do the code patches based on the [patches tree](/XMegaForArduino/patches)
-
+Because of the 'infighting' that had been going on over at Arduino.cc regarding the software and "who has the rights", etc. I have not done ANYTHING with respect to porting XMegaForArduino over to the latest IDE (1.6.xx).  Once it has become obvious that there are no 'code in flux' issues that would cause me to waste my time [it's close to that now], AND the various Linux distros and BSD ports are consistent in the compilers and tools being used, I'll once again make sure that the code is compatible with the latest version, standardizing on whatever Arduino.cc supports.  Until then, you can still download the 1.06 IDE and do the code patches based on the [patches tree](/XMegaForArduino/patches)
 
 
