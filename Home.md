@@ -19,7 +19,11 @@ available for user code space.  This project has specifically been designed to a
 the Arduino IDE 'as-is', by simply using symbolic links to point to the 'cores' and 'variants'
 directories (or copying the files directly) within the arduino environment.
 
-Basic (summarized) instructions for modifying the Arduino IDE can be found on the page titled [Modifying the existing Arduino IDE](https://github.com/XMegaForArduino/arduino/wiki/Modifying-the-existing-Arduino-IDE). It is also (somewhat) documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
+The newer IDEs (1.6.x and later) have the ability to extend them using a board support URL.  The
+necessary files are all located in the [IDE](/XMegaForArduino/IDE) subproject in this repository.
+
+Hardware Manager URL:  [package_XMegaForArduino_index.json](https://raw.githubusercontent.com/XMegaForArduino/IDE/master/package_XMegaForArduino_index.json)
+
+Basic (summarized) instructions for modifying the (older) Arduino 1.0.x IDE can be found on the page titled [Modifying the existing Arduino IDE](https://github.com/XMegaForArduino/arduino/wiki/Modifying-the-existing-Arduino-IDE). It is also (somewhat) documented in the [Arduino Playground](http://playground.arduino.cc/Main/CustomizeArduinoIDE).
 
 For more information, visit the [S.F.T. Inc. xmega64d4 project page](http://mrp3.com/xmega64d4.html) or the [XMega For Arduino github website](http://xmegaforarduino.github.io).
-
